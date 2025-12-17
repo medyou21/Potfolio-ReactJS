@@ -75,7 +75,7 @@ Toutes les cartes et sections s’adaptent automatiquement à la largeur de l’
 1. Cloner le dépôt :
 
 ```bash
-git clone https://github.com/medyou21/Potfolio-ReactJS.git
+git clone <url_du_repo>
 cd  Potfolio-ReactJS
 npm install
 npm start
